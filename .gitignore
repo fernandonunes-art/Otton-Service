@@ -1,0 +1,14 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Runtime data & user uploads (LGPD)
+db.json
+db.json.tmp
+uploads/*
+!uploads/.gitkeep

@@ -1,0 +1,6 @@
+{
+  "name": "Sistema de Automação de Documentos",
+  "description": "Plataforma de automação de documentos judiciais e de engenharia, gestão logística de ordens de serviço e acompanhamento financeiro integrado.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

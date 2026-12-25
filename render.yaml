@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: otton-automacao-documentos
+    runtime: node
+    plan: free
+    region: oregon
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GOOGLE_MAPS_PLATFORM_KEY
+        sync: false
+      - key: APP_URL
+        sync: false
+      # Opcional (recomendado com Persistent Disk em planos pagos do Render):
+      # - key: DATA_DIR
+      #   value: /var/data
+      # - key: UPLOADS_DIR
+      #   value: /var/data/uploads
